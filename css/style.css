@@ -311,6 +311,32 @@ button {
   width: 100%;
 }
 
+/* Covid notice */
+.notice {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  min-height: 72px;
+  padding: 20px 24px;
+  border-radius: var(--radius-card);
+  font-size: 16px;
+  line-height: 22.4px;
+  color: var(--gray-1);
+  background: var(--notice-bg);
+}
+
+.notice img {
+  flex: none;
+}
+
+.home-notice {
+  margin-top: 50px;
+}
+
+.home-notice + .section {
+  margin-top: 50px;
+}
+
 /* Hero */
 .hero {
   height: 500px;
@@ -336,4 +362,59 @@ button {
   margin: 20px auto 0;
   font-size: 20px;
   line-height: 28px;
+}
+
+/* Cards */
+.section {
+  margin-top: 60px;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 32px;
+  color: var(--heading);
+}
+
+.section-text {
+  max-width: 610px;
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 22.4px;
+  color: var(--gray-1);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.section-text + .card-grid {
+  margin-top: 29px;
+}
+
+.card-image {
+  width: 100%;
+  height: 220px;
+  border-radius: var(--radius-card);
+  object-fit: cover;
+}
+
+.card-title {
+  margin-top: 14px;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 24px;
+  color: var(--heading);
+}
+
+.card-text {
+  margin-top: 6px;
+  font-size: 14px;
+  line-height: 17px;
+  color: var(--heading);
 }
