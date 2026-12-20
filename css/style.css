@@ -418,3 +418,62 @@ button {
   line-height: 17px;
   color: var(--heading);
 }
+
+/* Inspiration posts */
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.post {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 10px;
+  height: 280px;
+  padding: 20px;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  color: var(--white);
+}
+
+.post-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.post::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(transparent, var(--card-overlay));
+}
+
+.post-dark::before {
+  background: linear-gradient(transparent, var(--card-overlay-dark));
+}
+
+.post-title,
+.post-text {
+  position: relative;
+  z-index: 1;
+}
+
+.post-title {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.post-text {
+  font-size: 16px;
+  line-height: 22px;
+}
