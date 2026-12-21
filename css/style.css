@@ -337,6 +337,63 @@ button {
   margin-top: 50px;
 }
 
+/* Footer */
+.footer-columns {
+  display: grid;
+  grid-template-columns: 315fr 242fr 242fr 242fr 199fr;
+  padding-bottom: 60px;
+}
+
+.footer-tagline {
+  width: 197px;
+  margin: 6px 0 0 28px;
+  font-size: 14px;
+  line-height: 19.6px;
+  color: var(--gray-2);
+}
+
+.footer-title {
+  margin-bottom: 20px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 19px;
+  color: var(--black);
+}
+
+.footer-list {
+  display: grid;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 17px;
+  color: var(--gray-2);
+}
+
+.footer-list a:hover {
+  color: var(--blue-1);
+}
+
+.footer-list .link {
+  color: var(--blue-1);
+}
+
+.footer-bar {
+  height: 40px;
+  background: var(--footer-bar);
+}
+
+.copyright {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 6px;
+  height: 40px;
+  padding-right: 105px;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 19.6px;
+  color: var(--gray-2);
+}
+
 /* Hero */
 .hero {
   height: 500px;
