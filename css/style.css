@@ -482,49 +482,60 @@ button {
   line-height: 22px;
 }
 
-/* Mobile menu */
-.nav-guest {
-  display: none;
-}
-
-.menu-btn {
-  display: none;
+/* Download banner */
+.banner {
   position: relative;
-  width: 40px;
-  height: 40px;
-  color: var(--gray-1);
+  isolation: isolate;
+  height: 280px;
+  margin-top: 60px;
+  padding: 64px 69px;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  background:
+    linear-gradient(to right, var(--card-overlay), transparent),
+    url("../assets/images/download-app-beach.webp") center / cover no-repeat;
 }
 
-.menu-btn span {
+.banner-content {
+  position: relative;
+  z-index: 1;
+  max-width: 580px;
+}
+
+.banner-title {
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 39px;
+  color: var(--white);
+}
+
+.banner-phone {
   position: absolute;
-  left: 10px;
-  width: 20px;
-  height: 2px;
-  border-radius: 2px;
-  background: currentColor;
-  transition: transform 0.15s, opacity 0.15s;
+  top: 12.28px;
+  left: calc(100% - 789px);
+  width: 719.71px;
+  max-width: none;
+  height: 515.6px;
+  transform: rotate(-15deg);
+  transform-origin: 0 0;
 }
 
-.menu-btn span:nth-child(1) {
-  top: 13px;
+.banner-phone-shade {
+  opacity: 0.6;
+  mix-blend-mode: multiply;
 }
 
-.menu-btn span:nth-child(2) {
-  top: 19px;
+/* Explore */
+.explore {
+  padding: 80px 0;
+  text-align: center;
 }
 
-.menu-btn span:nth-child(3) {
-  top: 25px;
-}
-
-.menu-btn.active span:nth-child(1) {
-  transform: translateY(6px) rotate(45deg);
-}
-
-.menu-btn.active span:nth-child(2) {
-  opacity: 0;
-}
-
-.menu-btn.active span:nth-child(3) {
-  transform: translateY(-6px) rotate(-45deg);
+.explore .link {
+  display: inline-block;
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 22px;
 }
