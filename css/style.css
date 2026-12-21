@@ -181,6 +181,53 @@ button {
   gap: 10px;
 }
 
+/* Mobile menu */
+.nav-guest {
+  display: none;
+}
+
+.menu-btn {
+  display: none;
+  position: relative;
+  width: 40px;
+  height: 40px;
+  color: var(--gray-1);
+}
+
+.menu-btn span {
+  position: absolute;
+  left: 10px;
+  width: 20px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform 0.15s, opacity 0.15s;
+}
+
+.menu-btn span:nth-child(1) {
+  top: 13px;
+}
+
+.menu-btn span:nth-child(2) {
+  top: 19px;
+}
+
+.menu-btn span:nth-child(3) {
+  top: 25px;
+}
+
+.menu-btn.active span:nth-child(1) {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.menu-btn.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-btn.active span:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
 /* Buttons */
 .btn {
   display: inline-flex;

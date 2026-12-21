@@ -1,0 +1,207 @@
+/* Small desktop */
+@media (max-width: 1279px) {
+  .container {
+    width: calc(100% - 80px);
+  }
+
+  .banner-phone {
+    left: calc(100% - 700px);
+  }
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .container {
+    width: calc(100% - 64px);
+  }
+
+  .header-inner {
+    grid-template-columns: 1fr auto auto;
+    column-gap: 12px;
+  }
+
+  .header-side {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .menu-btn {
+    display: block;
+    grid-column: 3;
+    margin-right: -10px;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 32px 16px;
+    background: var(--white);
+    box-shadow: var(--shadow-menu);
+  }
+
+  .nav.show {
+    display: flex;
+  }
+
+  .nav a {
+    padding: 14px 0;
+    text-decoration: none;
+    color: var(--gray-1);
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 30px;
+  }
+
+  .post-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .post:last-child {
+    grid-column: span 2;
+  }
+
+  .banner {
+    height: 340px;
+    padding: 50px 40px;
+  }
+
+  .banner-content {
+    max-width: 330px;
+  }
+
+  .banner-phone {
+    left: 35%;
+  }
+
+  .footer-columns {
+    grid-template-columns: repeat(4, auto);
+    justify-content: space-between;
+    gap: 40px 24px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .copyright {
+    padding-right: 0;
+  }
+}
+
+/* Small tablet */
+@media (max-width: 899px) {
+  .booking-bar {
+    grid-template-columns: repeat(6, 1fr);
+    height: auto;
+  }
+
+  .booking-bar > :nth-child(1) {
+    grid-column: span 6;
+  }
+
+  .booking-bar > :nth-child(2),
+  .booking-bar > :nth-child(3) {
+    grid-column: span 3;
+  }
+
+  .booking-bar > :nth-child(4),
+  .booking-bar > :nth-child(5) {
+    grid-column: span 3;
+  }
+
+  .booking-bar .field {
+    height: 44px;
+  }
+}
+
+/* Large phone */
+@media (max-width: 767px) {
+  .banner {
+    height: 580px;
+    padding: 32px 24px;
+    background:
+      linear-gradient(var(--card-overlay), transparent),
+      url("../assets/images/download-app-beach.webp") center / cover no-repeat;
+  }
+
+  .banner-content {
+    max-width: none;
+  }
+
+  .banner-phone {
+    top: 320px;
+    left: calc(50% - 360px);
+  }
+}
+
+/* Phone */
+@media (max-width: 599px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  .header-home .header-guest {
+    display: none;
+  }
+
+  .nav-guest {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 8px;
+  }
+
+  .nav {
+    padding: 8px 16px 16px;
+  }
+
+  .nav .nav-guest a {
+    padding: 10px 18px;
+    color: var(--blue-1);
+  }
+
+  .nav .nav-guest a:last-child {
+    color: var(--white);
+  }
+
+  .hero {
+    padding: 130px 20px 0;
+  }
+
+  .booking-bar > :nth-child(n) {
+    grid-column: span 6;
+  }
+
+  .notice {
+    gap: 16px;
+    padding: 20px 16px;
+  }
+
+  .card-grid,
+  .post-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .post:last-child {
+    grid-column: auto;
+  }
+
+  .explore {
+    padding: 60px 0;
+  }
+
+  .footer-columns {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .copyright {
+    justify-content: center;
+  }
+}
