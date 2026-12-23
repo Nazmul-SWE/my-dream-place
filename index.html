@@ -23,15 +23,15 @@
         <a href="#">About</a>
         <a href="#">Contact</a>
         <div class="nav-guest">
-          <a class="btn btn-small btn-outline" href="#">Register</a>
-          <a class="btn btn-small" href="#">Sign In</a>
+          <a class="btn btn-small btn-outline" href="register.html">Register</a>
+          <a class="btn btn-small" href="sign-in.html">Sign In</a>
         </div>
       </nav>
 
       <div class="header-side">
         <div class="header-guest">
-          <a class="btn btn-small btn-outline" href="#">Register</a>
-          <a class="btn btn-small" href="#">Sign In</a>
+          <a class="btn btn-small btn-outline" href="register.html">Register</a>
+          <a class="btn btn-small" href="sign-in.html">Sign In</a>
         </div>
       </div>
 
@@ -72,6 +72,22 @@
             <img src="assets/icons/user-square.svg" width="20" height="20" alt="">
             <span class="field-text empty" id="guestText">Guests</span>
           </button>
+          <div class="guest-box" id="guestBox">
+            <div class="counter" data-min="0">
+              <span class="counter-name">Adults</span>
+              <button class="minus" type="button" aria-label="Remove">-</button>
+              <span class="count">0</span>
+              <button class="plus" type="button" aria-label="Add">+</button>
+              <input type="hidden" name="adult" value="0">
+            </div>
+            <div class="counter" data-min="0">
+              <span class="counter-name">Children</span>
+              <button class="minus" type="button" aria-label="Remove">-</button>
+              <span class="count">0</span>
+              <button class="plus" type="button" aria-label="Add">+</button>
+              <input type="hidden" name="children" value="0">
+            </div>
+          </div>
         </div>
         <button class="btn" type="submit">Search</button>
       </form>
@@ -232,5 +248,6 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
 </body>
 </html>

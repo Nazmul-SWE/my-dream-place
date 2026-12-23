@@ -204,4 +204,8 @@
   .copyright {
     justify-content: center;
   }
+
+  .auth {
+    padding-top: 48px;
+  }
 }

@@ -262,6 +262,16 @@ button {
   box-shadow: inset 0 0 0 1px var(--blue-1);
 }
 
+.btn-google {
+  color: var(--gray-2);
+  background: var(--white);
+  box-shadow: inset 0 0 0 1px var(--gray-5);
+}
+
+.btn-facebook {
+  background: var(--facebook);
+}
+
 /* Input fields */
 .field {
   position: relative;
@@ -358,6 +368,57 @@ button {
   width: 100%;
 }
 
+.guest-box {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  right: 0;
+  min-width: 210px;
+  padding: 12px;
+  display: none;
+  gap: 12px;
+  border-radius: var(--radius-card);
+  background: var(--white);
+  box-shadow: var(--shadow-menu);
+}
+
+.guest-box.show {
+  display: grid;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--gray-1);
+}
+
+.counter-name {
+  flex: 1;
+}
+
+.counter button {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-button);
+  font-size: 16px;
+  line-height: 28px;
+  color: var(--blue-1);
+  background: var(--blue-1-10);
+}
+
+.counter button:disabled {
+  color: var(--gray-4);
+  background: var(--gray-6);
+  cursor: default;
+}
+
+.count {
+  width: 32px;
+  text-align: center;
+}
+
 /* Covid notice */
 .notice {
   display: flex;
@@ -382,6 +443,35 @@ button {
 
 .home-notice + .section {
   margin-top: 50px;
+}
+
+/* Checkbox */
+.checkbox {
+  flex: none;
+  appearance: none;
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--gray-4);
+  border-radius: 5px;
+  background: var(--white);
+  cursor: pointer;
+}
+
+.checkbox:checked {
+  border-color: var(--blue-1);
+  background: var(--blue-1);
+}
+
+.checkbox:checked::after {
+  content: "";
+  display: block;
+  width: 6px;
+  height: 11px;
+  margin: 1px auto 0;
+  border: solid var(--white);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
 }
 
 /* Footer */
@@ -642,4 +732,156 @@ button {
   margin-top: 16px;
   font-size: 16px;
   line-height: 22px;
+}
+
+/* Auth pages */
+.auth {
+  width: 400px;
+  max-width: calc(100% - 32px);
+  margin: 0 auto;
+  padding: 92px 0 60px;
+}
+
+.auth-title {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 32px;
+  text-align: center;
+  color: var(--heading);
+}
+
+.auth-form {
+  margin-top: 40px;
+}
+
+.auth-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.auth-remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gray-2);
+  cursor: pointer;
+}
+
+.auth-options .link {
+  font-weight: 500;
+}
+
+.auth .btn {
+  width: 100%;
+}
+
+.auth-submit {
+  margin-top: 30px;
+}
+
+.auth-options + .auth-submit {
+  margin-top: 0;
+}
+
+.auth-divider {
+  display: flex;
+  justify-content: center;
+  margin: 24px 0;
+  font-size: 14px;
+  line-height: 18px;
+  color: var(--gray-2);
+  background: linear-gradient(var(--gray-5), var(--gray-5)) center / 100% 1px no-repeat;
+}
+
+.auth-divider span {
+  padding: 3px 16px;
+  background: var(--white);
+}
+
+.auth .btn + .btn {
+  margin-top: 12px;
+}
+
+.auth-switch {
+  margin-top: 60px;
+  font-size: 16px;
+  line-height: 19px;
+  text-align: center;
+  color: var(--gray-2);
+}
+
+/* Register and password pages */
+.auth-intro {
+  margin-top: 12px;
+  font-size: 16px;
+  line-height: 22px;
+  text-align: center;
+  color: var(--gray-2);
+}
+
+.auth-intro strong {
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.auth-terms {
+  margin-top: 24px;
+  font-size: 14px;
+  line-height: 18px;
+  color: var(--gray-2);
+}
+
+/* Auth form */
+.form-group + .form-group {
+  margin-top: 20px;
+}
+
+.form-group-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--heading);
+}
+
+.form-group .field {
+  cursor: text;
+}
+
+.form-group .field-input {
+  height: 21px;
+  font-size: 15px;
+  line-height: 21px;
+}
+
+.form-group .field-input::placeholder {
+  color: var(--gray-6);
+}
+
+.form-group .field:focus-within .field-input::placeholder {
+  color: var(--gray-2);
+}
+
+.eye-btn {
+  position: relative;
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+
+.eye-btn.active::after {
+  content: "";
+  position: absolute;
+  top: 9px;
+  left: 0;
+  width: 20px;
+  height: 1.5px;
+  background: var(--gray-2);
+  transform: rotate(-45deg);
 }

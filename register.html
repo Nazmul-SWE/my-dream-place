@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a new account">
+  <title>Register - my Dream Place</title>
+  <link rel="icon" href="assets/icons/plane-blue.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="assets/icons/plane-blue.svg" width="24" height="24" alt=""> my Dream Place</a>
+    </div>
+  </header>
+
+  <main class="auth">
+    <h1 class="auth-title">Register</h1>
+
+    <form class="auth-form" id="registerForm" novalidate>
+      <div class="form-group">
+        <label class="form-group-label" for="email">Email address</label>
+        <div class="field">
+          <input class="field-input" id="email" type="email" placeholder="Email address">
+        </div>
+      </div>
+      <button class="btn auth-submit" type="submit">Continue with email</button>
+    </form>
+
+    <p class="auth-divider"><span>or use one of these options</span></p>
+
+    <button class="btn btn-google social-btn" type="button"><img src="assets/images/google.png" width="20" height="20" alt=""> Continue with Google</button>
+    <button class="btn btn-facebook social-btn" type="button"><img src="assets/icons/facebook.svg" width="20" height="20" alt=""> Continue with Facebook</button>
+
+    <p class="auth-switch">Already have an account? <a class="link" href="sign-in.html">Sign in</a></p>
+  </main>
+</body>
+</html>
