@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,13 +11,15 @@
   <link rel="stylesheet" href="css/responsive.css">
   <script src="js/session.js"></script>
 </head>
+
 <body class="search-page">
 
   <div class="search-band">
     <!-- Header -->
     <header class="header header-blue">
       <div class="container header-inner">
-        <a class="logo" href="index.html"><img src="assets/icons/plane-white.svg" width="24" height="24" alt=""> my Dream Place</a>
+        <a class="logo" href="index.html"><img src="assets/icons/plane-white.svg" width="24" height="24" alt=""> my
+          Dream Place</a>
 
         <nav class="nav" id="nav">
           <a href="index.html">Home</a>
@@ -28,15 +31,19 @@
 
         <div class="header-side">
           <div class="header-user">
-            <button type="button" aria-label="Notifications"><img src="assets/icons/notification-white.svg" width="24" height="24" alt=""></button>
+            <button type="button" aria-label="Notifications"><img src="assets/icons/notification-white.svg" width="24"
+                height="24" alt=""></button>
             <button class="avatar-btn" id="userBtn" type="button" aria-label="User menu">
               <img src="assets/images/avatar.webp" width="44" height="44" alt="">
             </button>
             <ul class="user-menu" id="userMenu">
-              <li><a href="#"><img src="assets/icons/manage-account.svg" width="20" height="20" alt=""> Manage account</a></li>
+              <li><a href="#"><img src="assets/icons/manage-account.svg" width="20" height="20" alt=""> Manage
+                  account</a></li>
               <li><a href="#"><img src="assets/icons/my-trips.svg" width="20" height="20" alt=""> My trips</a></li>
-              <li><a href="#"><img src="assets/icons/wallet.svg" width="20" height="20" alt=""> Reward and wallet</a></li>
-              <li><button id="signOutBtn" type="button"><img src="assets/icons/sign-out.svg" width="20" height="20" alt=""> Sign out</button></li>
+              <li><a href="#"><img src="assets/icons/wallet.svg" width="20" height="20" alt=""> Reward and wallet</a>
+              </li>
+              <li><button id="signOutBtn" type="button"><img src="assets/icons/sign-out.svg" width="20" height="20"
+                    alt=""> Sign out</button></li>
             </ul>
           </div>
         </div>
@@ -56,17 +63,20 @@
       <form class="booking-bar" id="bookingForm" action="search.html">
         <label class="field">
           <img src="assets/icons/location.svg" width="20" height="20" alt="">
-          <input class="field-input" type="text" name="destination" value="Melbourne" placeholder="Where are you going?" autocomplete="off">
+          <input class="field-input" type="text" name="destination" value="Melbourne" placeholder="Where are you going?"
+            autocomplete="off">
         </label>
         <label class="field field-43">
           <img src="assets/icons/calendar.svg" width="20" height="20" alt="">
           <span class="field-text" id="checkinText">Mar 18, 2022</span>
-          <input class="field-date" id="checkin" type="date" name="checkin" value="2022-03-18" aria-label="Check in date">
+          <input class="field-date" id="checkin" type="date" name="checkin" value="2022-03-18"
+            aria-label="Check in date">
         </label>
         <label class="field">
           <img src="assets/icons/calendar.svg" width="20" height="20" alt="">
           <span class="field-text" id="checkoutText">March 20, 2022</span>
-          <input class="field-date" id="checkout" type="date" name="checkout" value="2022-03-20" aria-label="Check out date">
+          <input class="field-date" id="checkout" type="date" name="checkout" value="2022-03-20"
+            aria-label="Check out date">
         </label>
         <div class="guests">
           <button class="field" id="guestBtn" type="button">
@@ -94,11 +104,161 @@
       </form>
 
       <div class="search-layout">
+
+        <!-- Filters -->
+        <aside class="filters">
+          <!-- Search by property name -->
+          <div class="property-search">
+            <label for="propertyName">Search by property name</label>
+            <div class="field">
+              <img src="assets/icons/search.svg" width="20" height="20" alt="">
+              <input class="field-input" id="propertyName" type="text" placeholder="eg. Beach westpalm">
+            </div>
+          </div>
+          <!-- Filter By -->
+          <h2 class="filters-heading">
+            Filter by
+            <button class="btn btn-small btn-light filters-btn" id="filterBtn" type="button">Show filters</button>
+          </h2>
+
+          <div class="filter-box" id="filterBox">
+            <!-- Your budget per day -->
+            <div class="filter-card">
+              <h3 class="filter-card-title">Your budget per day</h3>
+              <div class="filter-card-body">
+                <div class="filter-list">
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="budget" value="0-200"> $ 0 - $ 200
+                    <span class="filter-option-count">200</span>
+                  </label>
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="budget" value="200-500"> $ 200 - $ 500
+                    <span class="filter-option-count">100</span>
+                  </label>
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="budget" value="500-1000"> $ 500 - $ 1,000
+                    <span class="filter-option-count">15</span>
+                  </label>
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="budget" value="1000-2000"> $ 1,000 - $ 2,000
+                    <span class="filter-option-count">12</span>
+                  </label>
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="budget" value="2000-5000"> $ 2,000 - $ 5,000
+                    <span class="filter-option-count">230</span>
+                  </label>
+                </div>
+                <!-- Set Your own budget -->
+                <label class="switch">
+                  Set your own budget
+                  <input class="switch-input" id="ownBudget" type="checkbox">
+                </label>
+                <!-- Budget value input box -->
+                <div class="own-budget" id="ownBudgetBox">
+
+                  <label class="field"><input class="field-input" id="minPrice" type="number" min="0"
+                      placeholder="$ Min"></label>
+
+                  <label class="field"><input class="field-input" id="maxPrice" type="number" min="0"
+                      placeholder="$ Max"></label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Rating  -->
+            <div class="filter-card">
+              <h3 class="filter-card-title">Rating</h3>
+              <div class="filter-card-body">
+                <p class="rating-title">Show only ratings more than</p>
+                <div class="rate-btns">
+                  <button class="rate-btn" type="button" data-rating="1">1 <img src="assets/icons/star.svg" width="18"
+                      height="18" alt=""></button>
+                  <button class="rate-btn" type="button" data-rating="2">2 <img src="assets/icons/star.svg" width="18"
+                      height="18" alt=""></button>
+                  <button class="rate-btn" type="button" data-rating="3">3 <img src="assets/icons/star.svg" width="18"
+                      height="18" alt=""></button>
+                  <button class="rate-btn" type="button" data-rating="4">4 <img src="assets/icons/star.svg" width="18"
+                      height="18" alt=""></button>
+                  <button class="rate-btn" type="button" data-rating="5">5 <img src="assets/icons/star.svg" width="18"
+                      height="18" alt=""></button>
+                </div>
+              </div>
+            </div>
+            <!-- Popular filters -->
+            <div class="filter-card">
+              <h3 class="filter-card-title">Popular Filters</h3>
+              <div class="filter-card-body">
+                <div class="filter-list">
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="feature" value="free-cancellation"> Free cancellation
+                    <span class="filter-option-count">200</span>
+                  </label>
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="feature" value="spa"> Spa
+                    <span class="filter-option-count">100</span>
+                  </label>
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="feature" value="beach-front"> Beach front
+                    <span class="filter-option-count">15</span>
+                  </label>
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="feature" value="hot-tub"> Hot tub/ jacuzzi
+                    <span class="filter-option-count">12</span>
+                  </label>
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="feature" value="no-credit-card"> Book without credit
+                    card
+                    <span class="filter-option-count">230</span>
+                  </label>
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="feature" value="no-prepayment"> No prepayment
+                    <span class="filter-option-count">12</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+            <!-- Activities -->
+            <div class="filter-card">
+              <h3 class="filter-card-title">Activities</h3>
+              <div class="filter-card-body">
+                <div class="filter-list">
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="feature" value="fishing"> Fishing
+                    <span class="filter-option-count">200</span>
+                  </label>
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="feature" value="hiking"> Hiking
+                    <span class="filter-option-count">100</span>
+                  </label>
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="feature" value="beach"> Beach
+                    <span class="filter-option-count">15</span>
+                  </label>
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="feature" value="cycling"> Cycling
+                    <span class="filter-option-count">12</span>
+                  </label>
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="feature" value="sauna"> Sauna
+                    <span class="filter-option-count">230</span>
+                  </label>
+                  <label class="filter-option">
+                    <input class="checkbox" type="checkbox" name="feature" value="night-lights"> Night lights
+                    <span class="filter-option-count">12</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
         <!-- Results -->
         <section>
-          <h1 class="results-title"><span id="placeName">Melbourne</span> : <span id="resultCount">2,582</span> search results found</h1>
+          <h1 class="results-title"><span id="placeName">Melbourne</span> : <span id="resultCount">2,582</span> search
+            results found</h1>
 
           <div class="results-toolbar">
+            <!-- Our top picks to Shared Space -->
             <div class="tabs">
               <button class="tab active" type="button" data-type="all">Our top picks</button>
               <button class="tab" type="button" data-type="hotel">Hotel and apartments</button>
@@ -106,6 +266,7 @@
               <button class="tab" type="button" data-type="resort">Resort</button>
               <button class="tab" type="button" data-type="shared">Shared Space</button>
             </div>
+            <!--  Sort by-->
             <div class="sort">
               <label class="sort-label" for="sort">Sort by</label>
               <select class="sort-select" id="sort">
@@ -115,6 +276,238 @@
                 <option value="name">Name: A to Z</option>
               </select>
             </div>
+          </div>
+          <!-- All Hotel List Start -->
+          <div class="results-list" id="resultList">
+            <!-- Lakeside Motel Warefront -->
+            <div class="result" data-name="Lakeside Motel Warefront" data-price="130" data-rating="4.5"
+              data-type="hotel" data-features="free-cancellation spa no-prepayment fishing beach">
+              <img class="result-image" src="assets/images/result-lakeside-motel-warefront.webp"
+                alt="Lakeside Motel Warefront">
+              <div class="result-body">
+                <div class="result-head">
+                  <h2 class="result-title">Lakeside Motel Warefront</h2>
+                  <span class="badge badge-red">Book now and receive 15% off</span>
+                </div>
+                <div class="result-main">
+                  <div class="result-info">
+                    <p class="result-rating"><img src="assets/icons/rating-4-5.svg" width="82" height="20" alt=""> 4.5
+                      (1200 Reviews)</p>
+                    <p class="result-offer">Live a little and celbrate with champagne</p>
+                    <p class="result-text">Reats include a glass of French champagne, parking and a late checkout. Gym
+                      included. Flexible cancellation applies</p>
+                    <a class="btn btn-small" href="#">See availability</a>
+                  </div>
+                  <div class="result-price">
+                    <span class="badge badge-green">5% off</span>
+                    <span>1 room 2 days</span>
+                    <span class="result-amount"><del>$150</del> $130</span>
+                    <span>Includes taxes and fees</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <!-- Julia Dens resort -->
+            <div class="result" data-name="Julia Dens Resort" data-price="240" data-rating="4.5" data-type="resort"
+              data-features="free-cancellation beach-front hot-tub hiking beach sauna">
+              <img class="result-image" src="assets/images/result-julia-dens-resort.webp" alt="Julia Dens Resort">
+              <div class="result-body">
+                <div class="result-head">
+                  <h2 class="result-title">Julia Dens Resort</h2>
+                </div>
+                <div class="result-main">
+                  <div class="result-info">
+                    <p class="result-rating"><img src="assets/icons/rating-4-5.svg" width="82" height="20" alt=""> 4.5
+                      (1200 Reviews)</p>
+                    <p class="result-offer">Live a little and celbrate with champagne</p>
+                    <p class="result-text">Reats include a glass of French champagne, parking and a late checkout. Gym
+                      included. Flexible cancellation applies</p>
+                    <a class="btn btn-small" href="#">See availability</a>
+                  </div>
+                  <div class="result-price">
+                    <span>1 room 2 days</span>
+                    <span class="result-amount">$240</span>
+                    <span>Includes taxes and fees</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Aghnim scepter Hotel -->
+            <div class="result" data-name="Aghnim Scepter Hotel" data-price="300" data-rating="4.5" data-type="hotel"
+              data-features="spa hot-tub cycling night-lights">
+              <img class="result-image" src="assets/images/result-aghnim-scepter-hotel.webp" alt="Aghnim Scepter Hotel"
+                loading="lazy">
+              <div class="result-body">
+                <div class="result-head">
+                  <h2 class="result-title">Aghnim Scepter Hotel</h2>
+                  <span class="badge badge-orange">Receive 30% discount on a restaurant</span>
+                </div>
+                <div class="result-main">
+                  <div class="result-info">
+                    <p class="result-rating"><img src="assets/icons/rating-4-5.svg" width="82" height="20" alt=""> 4.5
+                      (1200 Reviews)</p>
+                    <p class="result-offer">Live a little and celbrate with champagne</p>
+                    <p class="result-text">Reats include a glass of French champagne, parking and a late checkout. Gym
+                      included. Flexible cancellation applies</p>
+                    <a class="btn btn-small" href="#">See availability</a>
+                  </div>
+                  <div class="result-price">
+                    <span>1 room 2 days</span>
+                    <span class="result-amount">$300</span>
+                    <span>Includes taxes and fees</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          <!-- Marinedford hotel -->
+            <div class="result" data-name="Marineford Hotel" data-price="120" data-rating="4.5" data-type="hotel"
+              data-features="free-cancellation no-credit-card fishing hiking">
+              <img class="result-image" src="assets/images/result-marineford-hotel.webp" alt="Marineford Hotel"
+                loading="lazy">
+              <div class="result-body">
+                <div class="result-head">
+                  <h2 class="result-title">Marineford Hotel</h2>
+                </div>
+                <div class="result-main">
+                  <div class="result-info">
+                    <p class="result-rating"><img src="assets/icons/rating-4-5.svg" width="82" height="20" alt=""> 4.5
+                      (1200 Reviews)</p>
+                    <p class="result-offer">Live a little and celbrate with champagne</p>
+                    <p class="result-text">Reats include a glass of French champagne, parking and a late checkout. Gym
+                      included. Flexible cancellation applies</p>
+                    <a class="btn btn-small" href="#">See availability</a>
+                  </div>
+                  <div class="result-price">
+                    <span>1 room 2 days</span>
+                    <span class="result-amount">$120</span>
+                    <span>Includes taxes and fees</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Shanghai Open house -->
+            <div class="result" data-name="Shanghai Open House" data-price="145" data-rating="4.5" data-type="shared"
+              data-features="no-credit-card no-prepayment night-lights">
+              <img class="result-image" src="assets/images/result-shanghai-open-house.webp" alt="Shanghai Open House"
+                loading="lazy">
+              <div class="result-body">
+                <div class="result-head">
+                  <h2 class="result-title">Shanghai Open House</h2>
+                </div>
+                <div class="result-main">
+                  <div class="result-info">
+                    <p class="result-rating"><img src="assets/icons/rating-4-5.svg" width="82" height="20" alt=""> 4.5
+                      (1200 Reviews)</p>
+                    <p class="result-offer">Live a little and celbrate with champagne</p>
+                    <p class="result-text">Reats include a glass of French champagne, parking and a late checkout. Gym
+                      included. Flexible cancellation applies</p>
+                    <a class="btn btn-small" href="#">See availability</a>
+                  </div>
+                  <div class="result-price">
+                    <span>1 room 2 days</span>
+                    <span class="result-amount">$145</span>
+                    <span>Includes taxes and fees</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ocean Waves Resort -->
+            <div class="result" data-name="Ocean Waves Resort" data-price="310" data-rating="4.5" data-type="resort"
+              data-features="beach-front spa fishing beach cycling">
+              <img class="result-image" src="assets/images/result-ocean-waves-resort.webp" alt="Ocean Waves Resort"
+                loading="lazy">
+              <div class="result-body">
+                <div class="result-head">
+                  <h2 class="result-title">Ocean Waves Resort</h2>
+                </div>
+                <div class="result-main">
+                  <div class="result-info">
+                    <p class="result-rating"><img src="assets/icons/rating-4-5.svg" width="82" height="20" alt=""> 4.5
+                      (1200 Reviews)</p>
+                    <p class="result-offer">Live a little and celbrate with champagne</p>
+                    <p class="result-text">Reats include a glass of French champagne, parking and a late checkout. Gym
+                      included. Flexible cancellation applies</p>
+                    <a class="btn btn-small" href="#">See availability</a>
+                  </div>
+                  <div class="result-price">
+                    <span>1 room 2 days</span>
+                    <span class="result-amount">$310</span>
+                    <span>Includes taxes and fees</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Maimi City frontier -->
+            <div class="result" data-name="Maimi City frontier" data-price="190" data-rating="4.5" data-type="residence"
+              data-features="free-cancellation no-credit-card night-lights sauna">
+              <img class="result-image" src="assets/images/result-maimi-city-frontier.webp" alt="Maimi City frontier"
+                loading="lazy">
+              <div class="result-body">
+                <div class="result-head">
+                  <h2 class="result-title">Maimi City frontier</h2>
+                  <span class="badge badge-orange">Receive 30% discount on a restaurant</span>
+                </div>
+                <div class="result-main">
+                  <div class="result-info">
+                    <p class="result-rating"><img src="assets/icons/rating-4-5.svg" width="82" height="20" alt=""> 4.5
+                      (1200 Reviews)</p>
+                    <p class="result-offer">Live a little and celbrate with champagne</p>
+                    <p class="result-text">Reats include a glass of French champagne, parking and a late checkout. Gym
+                      included. Flexible cancellation applies</p>
+                    <a class="btn btn-small" href="#">See availability</a>
+                  </div>
+                  <div class="result-price">
+                    <span class="badge badge-green">15% off</span>
+                    <span>1 room 2 days</span>
+                    <span class="result-amount"><del>$200</del> $190</span>
+                    <span>Includes taxes and fees</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Lakeside Motel Warefront -->
+            <div class="result" data-name="Lakeside Motel Warefront" data-price="300" data-rating="4.5"
+              data-type="residence" data-features="no-prepayment hot-tub hiking cycling">
+              <img class="result-image" src="assets/images/result-lakeside-motel-warefront-2.webp"
+                alt="Lakeside Motel Warefront" loading="lazy">
+              <div class="result-body">
+                <div class="result-head">
+                  <h2 class="result-title">Lakeside Motel Warefront</h2>
+                </div>
+                <div class="result-main">
+                  <div class="result-info">
+                    <p class="result-rating"><img src="assets/icons/rating-4-5.svg" width="82" height="20" alt=""> 4.5
+                      (1200 Reviews)</p>
+                    <p class="result-offer">Live a little and celbrate with champagne</p>
+                    <p class="result-text">Reats include a glass of French champagne, parking and a late checkout. Gym
+                      included. Flexible cancellation applies</p>
+                    <a class="btn btn-small" href="#">See availability</a>
+                  </div>
+                  <div class="result-price">
+                    <span class="badge badge-green">15% off</span>
+                    <span>1 room 2 days</span>
+                    <span class="result-amount"><del>$320</del> $300</span>
+                    <span>Includes taxes and fees</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- All Hotel List End -->
+
+          <!-- No hotel found if the condition are not matched  -->
+          <p class="no-result" id="noResult">No hotel found, try to remove some filters</p>
+          <!-- Load more results -->
+          <div class="results-more">
+            <button class="btn btn-small btn-light" id="loadMoreBtn" type="button">Load more results</button>
           </div>
         </section>
       </div>
@@ -131,7 +524,8 @@
   <footer>
     <div class="container footer-columns">
       <div class="footer-brand">
-        <a class="logo" href="index.html"><img src="assets/icons/plane-blue.svg" width="24" height="24" alt=""> my Dream Place</a>
+        <a class="logo" href="index.html"><img src="assets/icons/plane-blue.svg" width="24" height="24" alt=""> my Dream
+          Place</a>
         <p class="footer-tagline">Your next goto companion for travel</p>
       </div>
       <div>
@@ -177,11 +571,14 @@
       </div>
     </div>
     <div class="footer-bar">
-      <p class="container copyright"><img src="assets/icons/copyright.svg" width="16" height="16" alt=""> my Dream Place 2022</p>
+      <p class="container copyright"><img src="assets/icons/copyright.svg" width="16" height="16" alt=""> my Dream Place
+        2022</p>
     </div>
   </footer>
 
   <script src="js/main.js"></script>
   <script src="js/booking.js"></script>
+  <script src="js/search.js"></script>
 </body>
+
 </html>
