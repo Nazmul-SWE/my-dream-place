@@ -7,6 +7,9 @@ Travel and hotel booking website made from a Figma design with HTML, CSS and Jav
 - Sign in (`sign-in.html`)
 - Register (`register.html`)
 - Create password (`create-password.html`)
+- Forgot password (`forgot-password.html`)
+- Check inbox (`check-inbox.html`)
+- Search results (`search.html`)
 
 ## How to run
 

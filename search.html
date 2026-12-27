@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find hotels, residences and resorts for your next trip">
+  <title>Search results - my Dream Place</title>
+  <link rel="icon" href="assets/icons/plane-blue.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/session.js"></script>
+</head>
+<body class="search-page">
+
+  <div class="search-band">
+    <!-- Header -->
+    <header class="header header-blue">
+      <div class="container header-inner">
+        <a class="logo" href="index.html"><img src="assets/icons/plane-white.svg" width="24" height="24" alt=""> my Dream Place</a>
+
+        <nav class="nav" id="nav">
+          <a href="index.html">Home</a>
+          <a href="#">Discover</a>
+          <a href="#">Activities</a>
+          <a href="#">About</a>
+          <a href="#">Contact</a>
+        </nav>
+
+        <div class="header-side">
+          <div class="header-user">
+            <button type="button" aria-label="Notifications"><img src="assets/icons/notification-white.svg" width="24" height="24" alt=""></button>
+            <button class="avatar-btn" id="userBtn" type="button" aria-label="User menu">
+              <img src="assets/images/avatar.webp" width="44" height="44" alt="">
+            </button>
+            <ul class="user-menu" id="userMenu">
+              <li><a href="#"><img src="assets/icons/manage-account.svg" width="20" height="20" alt=""> Manage account</a></li>
+              <li><a href="#"><img src="assets/icons/my-trips.svg" width="20" height="20" alt=""> My trips</a></li>
+              <li><a href="#"><img src="assets/icons/wallet.svg" width="20" height="20" alt=""> Reward and wallet</a></li>
+              <li><button id="signOutBtn" type="button"><img src="assets/icons/sign-out.svg" width="20" height="20" alt=""> Sign out</button></li>
+            </ul>
+          </div>
+        </div>
+
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <div class="container">
+      <!-- Booking bar -->
+      <form class="booking-bar" id="bookingForm" action="search.html">
+        <label class="field">
+          <img src="assets/icons/location.svg" width="20" height="20" alt="">
+          <input class="field-input" type="text" name="destination" value="Melbourne" placeholder="Where are you going?" autocomplete="off">
+        </label>
+        <label class="field field-43">
+          <img src="assets/icons/calendar.svg" width="20" height="20" alt="">
+          <span class="field-text" id="checkinText">Mar 18, 2022</span>
+          <input class="field-date" id="checkin" type="date" name="checkin" value="2022-03-18" aria-label="Check in date">
+        </label>
+        <label class="field">
+          <img src="assets/icons/calendar.svg" width="20" height="20" alt="">
+          <span class="field-text" id="checkoutText">March 20, 2022</span>
+          <input class="field-date" id="checkout" type="date" name="checkout" value="2022-03-20" aria-label="Check out date">
+        </label>
+        <div class="guests">
+          <button class="field" id="guestBtn" type="button">
+            <img src="assets/icons/user-square.svg" width="20" height="20" alt="">
+            <span class="field-text" id="guestText">2 adult, 1 room</span>
+          </button>
+          <div class="guest-box" id="guestBox">
+            <div class="counter" data-min="1">
+              <span class="counter-name">Adults</span>
+              <button class="minus" type="button" aria-label="Remove">-</button>
+              <span class="count">2</span>
+              <button class="plus" type="button" aria-label="Add">+</button>
+              <input type="hidden" name="adult" value="2">
+            </div>
+            <div class="counter" data-min="1">
+              <span class="counter-name">Rooms</span>
+              <button class="minus" type="button" aria-label="Remove">-</button>
+              <span class="count">1</span>
+              <button class="plus" type="button" aria-label="Add">+</button>
+              <input type="hidden" name="room" value="1">
+            </div>
+          </div>
+        </div>
+        <button class="btn" type="submit">Search</button>
+      </form>
+
+      <div class="search-layout">
+        <!-- Results -->
+        <section>
+          <h1 class="results-title"><span id="placeName">Melbourne</span> : <span id="resultCount">2,582</span> search results found</h1>
+
+          <div class="results-toolbar">
+            <div class="tabs">
+              <button class="tab active" type="button" data-type="all">Our top picks</button>
+              <button class="tab" type="button" data-type="hotel">Hotel and apartments</button>
+              <button class="tab" type="button" data-type="residence">Residence</button>
+              <button class="tab" type="button" data-type="resort">Resort</button>
+              <button class="tab" type="button" data-type="shared">Shared Space</button>
+            </div>
+            <div class="sort">
+              <label class="sort-label" for="sort">Sort by</label>
+              <select class="sort-select" id="sort">
+                <option value="recommended">Recommended</option>
+                <option value="low">Price: low to high</option>
+                <option value="high">Price: high to low</option>
+                <option value="name">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- Covid notice -->
+    <p class="notice container search-notice">
+      <img src="assets/icons/danger.svg" width="32" height="32" alt="">
+      <span>Check the latest COVID-19 restrictions before you travel. <a class="link" href="#">Learn more</a></span>
+    </p>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-columns">
+      <div class="footer-brand">
+        <a class="logo" href="index.html"><img src="assets/icons/plane-blue.svg" width="24" height="24" alt=""> my Dream Place</a>
+        <p class="footer-tagline">Your next goto companion for travel</p>
+      </div>
+      <div>
+        <h2 class="footer-title">Company</h2>
+        <ul class="footer-list">
+          <li><a href="#">About</a></li>
+          <li><a href="#">Jobs</a></li>
+          <li><a href="#">Newsroom</a></li>
+          <li><a href="#">Advertising</a></li>
+          <li><a href="#">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Explore</h2>
+        <ul class="footer-list">
+          <li><a href="#">Australia</a></li>
+          <li><a href="#">New Zealand</a></li>
+          <li><a href="#">United States America (USA)</a></li>
+          <li><a href="#">Greece</a></li>
+          <li><a href="#">Maldives</a></li>
+          <li><a href="#">Singapore</a></li>
+          <li><a class="link" href="#">See more</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Terms and Policies</h2>
+        <ul class="footer-list">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of use</a></li>
+          <li><a href="#">Acessibility</a></li>
+          <li><a href="#">Reward system policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Help</h2>
+        <ul class="footer-list">
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Cancel your bookings</a></li>
+          <li><a href="#">Use Coupon</a></li>
+          <li><a href="#">Refund Policies</a></li>
+          <li><a href="#">International Travel Documents</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <p class="container copyright"><img src="assets/icons/copyright.svg" width="16" height="16" alt=""> my Dream Place 2022</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>
